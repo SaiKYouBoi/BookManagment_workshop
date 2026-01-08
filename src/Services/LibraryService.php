@@ -28,4 +28,9 @@ class LibraryService
     {
         return $this->repo->findByTitle($title);
     }
+
+    public function getBooks(): array
+    {
+        return $this->repo->getBooks();
+    }
 }

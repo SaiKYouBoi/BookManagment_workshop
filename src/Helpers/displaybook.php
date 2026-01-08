@@ -1,7 +1,9 @@
-<?php 
-function display_books(array $books): void {
+<?php
+
+function display_bookss(array $books): void {
     foreach ($books as $book) {
-        echo $book->getTitle() . " by " . $book->getAuthor()->getauthorName() .
-             " - " . $book->getPrice() . "DH (Stock: " . $book->getStock() . ")\n";
+        echo $book->getTitle() . " | ";
+        echo $book->getPrice() . "DH | ";
+        echo "Stock: " . $book->getStock() . "\n";
     }
 }
